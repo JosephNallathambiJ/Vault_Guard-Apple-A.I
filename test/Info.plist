@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSMicrophoneInjectionUsageDescription</key>
+	<string>Vault Guard uses your microphone for voice commands and document transcription</string>
+	<key>NScameraUsageDescription</key>
+	<string>Vault Guard requires camera access to scan medical prescriptions and documents</string>
+</dict>
+</plist>
